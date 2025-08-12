@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kayseri 2050</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Harita için stil */
+    #map {
+      width: 100%;
+      max-width: 900px;
+      height: 400px;
+      margin: 40px auto;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#" class="logo">
+      <img src="/images/parkeye2.png" alt="ParkEYE Logo" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#">Anasayfa</a></li>
+      <li><a href="projemiz.html">Projemiz</a></li>
+      <li><a href="hakkimizda.html">Hakkımızda</a></li>
+      <li><a href="iletisim.html">İletişim</a></li>
+      <li><a href="sss.html">S.S.S.</a></li>
+      <li><a href="fiyatlandirma.html">Fiyatlandırma</a></li>
+      <li><a href="ekibimiz.html">Ekibimiz</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero-section">
+    <div class="hero-text">
+      <h1>Kayseri ParkEYE ile geleceğe Hazır</h1>
+      <p>ParkEYE ile geleceğin akıllı şehir çözümleri burada.</p>
+      <button>Detayları İncele</button>
+    </div>
+    <div class="hero-image">
+      <img src="/images/log2.png" alt="Hero Görsel" />
+    </div>
+  </header>
+
+  <section id="about-us" class="about-us">
+    <div class="container">
+      <div class="circular-image">
+        <img src="/images/parkeye.png" alt="ParkEYE" />
+      </div>
+      <div>
+        <h2>Hakkımızda</h2>
+        <p>
+          ParkEYE, Kayseri'nin geleceğine akıllı şehir çözümleri sunmak için çalışan bir projedir. Yenilikçi teknolojilerle şehir yaşamını kolaylaştırıyoruz.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="text-content">
+      <h1>📌 ParkEYE ile Akıllı Şehirlerde Park Yönetiminde Devrim</h1>
+      <p>
+        Günümüzde park yeri aramak, yalnızca şehirler için değil, şehir yönetimleri için de ciddi bir sorun. Araçta meydana gelen her yıl büyümesi, toplu taşımanın yetersiz kalma koşulları ve düzensiz parkın çoğalması; zaman kaybı, çevre kirliliği ve trafik izleri gibi zincirleme problemlere yol açar.
+
+        Dünya çapında bu soruna yönelik ürün çözümleri arasında sensörlü sistemli park yönetimi, yapay zeka ile plaka tanıma, mobil rezervasyon sistemleri ve dinamik modül modelleri bulunmaktadır. Bu çözümlerin farklı avantajları sunsa da genellikle yüksek kurulum maliyeti, bakım sorunu, veri güvenliği ve kullanıcı deneyimi sorunlarıyla karşılaşılıyor.
+      </p>
+    </div>
+    <div class="image-content">
+      <img src="/images/örnek.png" alt="Örnek Görsel" />
+    </div>
+  </section>
+
+  <section class="content-wrapper">
+    <div class="left-image">
+      <img src="/images/örnk.png" alt="Örnek Resim" />
+    </div>
+    <div class="right-text">
+      <h1>🌟 ParkEYE'nin Avantajları</h1>
+      <p>
+        Tüm Türkiye'de Tek Platform → Belediyeler, AVM'ler, hastaneler ve ulusal düzeydeki özel otoparklar.<br>
+        Gerçek Zamanlı Doluluk + Rezervasyon Entegrasyonu → Sürücü, park yerine gitmeden garanti edebilir.<br>
+        Web ve Mobil Üzerinden Rezervasyon → Kullanıcılar, ister mobil uygulama ister web sitesi aracılığıyla kolayca rezervasyon yapabilir.<br>
+        Yapay Zeka ile Otomasyon → Plaka tanıma ve otomatik ödeme ile giriş-çıkış süresi %70 kısalıdır.<br>
+        Yakıt ve Zaman Tasarrufu → Park arama süresinin %50'si hem kullanıcının hem emeğinin katkısını sağlar.<br>
+        Kullanıcı Topluluğu ve Yorum Sistemi → Sosyal etkileşim ile güvenilir park noktalarının parlaması.<br>
+        Çoklu Gelir Modeli → Abonelik, komisyon, reklam ve premium özellikleriyle sürdürülebilir finansman.<br>
+        Kolay Entegrasyon → Mevcut otopark yönetim yazılımlarıyla hızlı terminal.<br>
+        Sürdürülebilir Şehir Yaşamı → Trafik sıkışıklığını karbon salımını düşürme hedefi.
+      </p>
+    </div>
+  </section>
+
+<section class="map-section">
+  <h2>Lokasyonumuz</h2>
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/place/Abdullah+G%C3%BCl+%C3%9Cniversitesi/@38.7411948,35.4781819,14z/data=!4m6!3m5!1s0x152b118c82226a79:0x9e5486f83ee76d46!8m2!3d38.737118!4d35.473534!16s%2Fm%2F0r8pg9z?entry=ttu&g_ep=EgoyMDI1MDgwNi4wIKXMDSoASAFQAw%3D%3D"
+      width="100%"
+      height="400"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="AGÜ Sümer Kampüsü Haritası"
+    ></iframe>
+  </div>
+</section>
+<section class="contact-section">
+  <h2>İletişim Bilgileri</h2>
+  <div class="contact-container">
+    <div class="contact-item">
+      <span class="icon">📍</span>
+      <p>Adres: Sümer Mah. Abdullah Gül Üniversitesi, Kayseri</p>
+    </div>
+    <div class="contact-item">
+      <span class="icon">📞</span>
+      <p>Telefon: +90 505 026 15 58</p>
+    </div>
+    <div class="contact-item">
+      <span class="icon">✉️</span>
+      <p>Email: info@parkeye.com</p>
+    </div>
+    <div class="contact-item">
+      <span class="icon">🌐</span>
+      <p>Web: www.parkeye.com</p>
+    </div>
+  </div>
+</section>
+</body>
+</html>

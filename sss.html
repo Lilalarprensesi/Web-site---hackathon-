@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kayseri 2050</title>
+  <link rel="stylesheet" href="sss.css" />
+</head>
+<body>
+<nav>
+<a href="#" class="logo"><img src="/images/parkeye2.png"  ></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Anasayfa</a></li>
+    <li><a href="projemiz.html">Projemiz</a></li>
+    <li><a href="hakkimizda.html">Hakkımızda</li></a></li>
+    <li><a href="iletisim.html">İletişim</a></li>
+    <li><a href="sss.html">S.S.S.</a></li>
+    <li><a href="fiyatlandirma.html">Fiyatlandırma</a></li>
+    <li><a href="ekibimiz.html">Ekibimiz</a></li>
+  </ul>
+</nav>
+    <section class="faq-section">
+        <h2>❓ Sıkça Sorulan Sorular</h2>
+        <div class="faq">
+            <div class="faq-item">
+                <button class="faq-question">1️⃣ ParkEYE hangi illerde kullanıma açık?</button>
+                <div class="faq-answer">ParkEYE platformu Türkiye'nin 81 ilinde kullanıma açık.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">2️⃣ ParkEYE platformuna nereden erişebilirim?</button>
+                <div class="faq-answer">Googleplay, Appstore ve ya web sitemizden ulaşabilirsiniz.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">3️⃣ Projenin iletişim kanalları nelerdir?</button>
+                <div class="faq-answer">Telefon, e-posta ve resmi sosyal medya hesapları üzerinden ulaşabilirsiniz.</div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // SSS aç/kapat fonksiyonu
+        document.querySelectorAll(".faq-question").forEach(button => {
+            button.addEventListener("click", () => {
+                const answer = button.nextElementSibling;
+                answer.style.display = answer.style.display === "block" ? "none" : "block";
+            });
+        });
+    </script>
+</body>
+</html>
